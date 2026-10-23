@@ -131,11 +131,18 @@ The implementation uses UUIDs for identifiers and UTC timestamps for creation an
 
 ## 9. Testing
 
-The implementation has been manually tested for user creation and updates, team creation and member listing, board creation and listing, task creation, task status updates, board export, and board closure.
+The application has been manually tested using Python test scripts and HTTP requests.
 
-Django system checks and HTTP requests have also been used to verify the API integration.
+The tested workflows include:
+- User creation, listing, description, and display-name updates.
+- Team creation, description, and member listing.
+- Board creation and listing of open boards.
+- Task creation and status updates.
+- Board export to a text file.
+- Closing a board after all its tasks are marked complete.
+- Django system checks and selected HTTP API endpoints.
 
-Further automated tests should cover invalid inputs, duplicate records, missing identifiers, team size limits, and attempts to close boards with incomplete tasks.
+Additional automated tests are recommended for invalid inputs, duplicate records, missing identifiers, the 50-member team limit, and attempts to close boards containing incomplete tasks.
 
 ## 10. Submission
 
